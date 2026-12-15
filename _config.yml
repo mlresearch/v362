@@ -1,0 +1,104 @@
+---
+booktitle: Proceedings of the AI for African Languages Conference 2026
+shortname: AfriLang
+volume: '362'
+year: '2026'
+start: 2026-12-10
+end: 2026-12-10
+published: 2026-12-15
+conference_number: '2'
+sections:
+- name: Preface
+  title: Preface
+- name: Contributed Papers
+  title: Contributed Papers
+layout: proceedings
+series: Proceedings of Machine Learning Research
+publisher: PMLR
+issn: 2640-3498
+id: AfriLang-2026
+month: 0
+cycles: false
+bibtex_editor: Bainomugisha, Engineer and Mwebaze, Ernest and Nakatumba-Nabende, Joyce
+  and Quinn, John and Muhanguzi, Joel Tibabwetiza
+editor:
+- given: Engineer
+  family: Bainomugisha
+- given: Ernest
+  family: Mwebaze
+- given: Joyce
+  family: Nakatumba-Nabende
+- given: John
+  family: Quinn
+- given: Joel Tibabwetiza
+  family: Muhanguzi
+title: Proceedings of Machine Learning Research
+description: |
+  Proceedings of the AI for African Languages Conference 2026
+    Held in Online (hosted from Kampala, Uganda) on 10 December 2026
+
+  Published as Volume 362 by the Proceedings of Machine Learning Research on 15 December 2026.
+
+  Volume Edited by:
+    Engineer Bainomugisha
+    Ernest Mwebaze
+    Joyce Nakatumba-Nabende
+    John Quinn
+    Joel Tibabwetiza Muhanguzi
+
+  Series Editors:
+    Tegan Emerson
+    Hoel Kervadec
+    Neil D. Lawrence
+date_str: 10 Dec
+url: https://proceedings.mlr.press
+author:
+  name: PMLR
+baseurl: "/v362"
+twitter_username: MLResearchPress
+github_username: mlresearch
+markdown: kramdown
+exclude:
+- README.md
+- Gemfile
+- ".gitignore"
+plugins:
+- jekyll-feed
+- jekyll-seo-tag
+- jekyll-remote-theme
+remote_theme: mlresearch/jekyll-theme
+style: pmlr
+permalink: "/:title.html"
+ghub:
+  edit: true
+  repository: v362
+display:
+  copy_button:
+    bibtex: true
+    endnote: true
+    apa: true
+  comments: false
+volume_type: Volume
+volume_dir: v362
+email: ''
+conference:
+  name: "AI for African Languages Conference"
+  url: https://afrilangai.github.io/
+  location: Online (hosted from Kampala, Uganda)
+  dates:
+  - 2026-12-10
+analytics:
+  google:
+    tracking_id: UA-92432422-1
+link_visibility:
+  openreview: true
+  pdf: true
+  supplementary: true
+  software: true
+  video: true
+  arxiv: true
+  doi: true
+  website: true
+orig_bibfile: afrilang26_clean.bib
+# Site settings
+# Original source:  afrilang26_clean.bib
